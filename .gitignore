@@ -1,0 +1,11 @@
+.DS_Store
+*.zip
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.log
+node_modules/
+.venv/
+dist/

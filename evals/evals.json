@@ -1,0 +1,23 @@
+{
+  "skill_name": "youtube-shorts-automation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Teach me how to start a faceless YouTube Shorts channel from zero in the storytelling niche. I have 1 hour per day and want to use free tools.",
+      "expected_output": "A beginner-friendly plan that starts with channel warm-up, then niche research, scripts, production workflow, upload cadence, and policy-safe monetization cautions.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Create 10 YouTube Shorts scripts for a movie recap channel, with titles and thumbnail text.",
+      "expected_output": "A script batch with 20-40 second scripts, hooks, payoffs, CTAs, titles, thumbnail text, visual notes, and clear warnings about movie-clip reused-content risk.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "My Shorts channel is close to monetization but most videos use AI voice and downloaded streamer clips. Audit the risks before I apply.",
+      "expected_output": "A monetization audit covering thresholds, reused-content risk, AI disclosure, Content ID/audio concerns, uploads to revise or private, and a ready/not-ready verdict.",
+      "files": []
+    }
+  ]
+}
